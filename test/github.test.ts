@@ -17,7 +17,7 @@ describe('GitHub API helpers', () => {
   const originalRepository = process.env.GITHUB_REPOSITORY;
 
   beforeEach(() => {
-    process.env.GITHUB_REPOSITORY = 'y-writings/calver-beacon-action';
+    process.env.GITHUB_REPOSITORY = 'yororaji/calver-beacon-action';
   });
 
   afterEach(() => {
@@ -31,7 +31,7 @@ describe('GitHub API helpers', () => {
 
     expect(context).toEqual({
       token: 'token-value',
-      owner: 'y-writings',
+      owner: 'yororaji',
       repo: 'calver-beacon-action',
       apiBaseUrl: 'https://api.github.com',
     });
@@ -172,7 +172,7 @@ describe('GitHub API helpers', () => {
       sha: 'latest-sha',
     });
     expect(global.fetch).toHaveBeenCalledWith(
-      'https://api.github.com/repos/y-writings/calver-beacon-action/git/matching-refs/tags/app-',
+      'https://api.github.com/repos/yororaji/calver-beacon-action/git/matching-refs/tags/app-',
       expect.any(Object),
     );
   });

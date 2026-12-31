@@ -52,7 +52,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: calver-tag
-        uses: y-writings/calver-beacon-action@v1
+        uses: yororaji/calver-beacon-action@v1
         with:
           target_ref: main
           calver_date: ${{ inputs.calver_date }}
