@@ -2,3 +2,5 @@ node_modules/
 coverage/
 vitest.config.d.ts
 .gh
+/.entire/
+.opencode/plugins/entire.ts
